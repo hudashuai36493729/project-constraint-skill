@@ -33,7 +33,7 @@
 
 ### 方式一：作为 Skill 使用
 
-- **DSH**：打开 设置 → 技能中枢 → 导入/添加技能来源，选择本仓库（或其 `project-constraint-skill` 目录），同步后启用。不同版本入口可能略有差异；若只支持 ZIP，可下载本仓库 ZIP 后导入。
+- **DSH**：把 `project-constraint-skill/SKILL.md` 所在的 `project-constraint-skill/` 目录放到用户级技能目录（默认 `~/.agents/skills/project-constraint-skill/`），或在 设置 → 技能中枢 中导入本技能目录/ZIP 后启用。不同版本入口可能略有差异。
 - **其他支持 SKILL.md 的 AI 工具**：把 `project-constraint-skill/` 整个目录放进你的 skills 目录，目录名和 frontmatter 的 `name` 都保持 `project-constraint-skill`。
 - 触发方式：开始一个项目/功能/网站/内容任务时自动生效；也可以说“按项目约束来”“先立规矩”“定成功条件”。
 
